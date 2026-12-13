@@ -1,0 +1,4 @@
+node_modules/ 
+mongodb/ 
+.env 
+server_python/.env 
